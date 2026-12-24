@@ -1,0 +1,7 @@
+Hey Robutler ternary engine slice (tt_um_robutler_hr_slice)
+Copyright 2026 Robutler. Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository contains a layout and a netlist built with cells of the SKY130 process kit (library sky130_fd_sc_hd):
+gds/tt_um_robutler_hr_slice.gds and src/tt_um_robutler_hr_slice_gl.v.
+The kit and its cells: Copyright 2020 The SkyWater PDK Authors, licensed under the Apache License, Version 2.0 (see LICENSE).
+Source: https://github.com/google/skywater-pdk
