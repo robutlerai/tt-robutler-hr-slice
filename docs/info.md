@@ -31,7 +31,7 @@ sky130_fd_sc_hd cells. The Tiny Tapeout precheck is Tiny Tapeout's own.
 |---|---|
 | Tiny Tapeout precheck (tt-support-tools 21568ef7, and the GitHub action) | pass: 17 checks, 0 failures, 0 errors; Magic full DRC count 0 |
 | Gate-level simulation | 25 of 25 tests pass at ss, tt and ff |
-| Static timing with signal integrity, 24.576 MHz, 250 ps clock uncertainty included | at the ss -40 C and ff -40 C corners: setup -0.281 ns on 4 endpoints and hold -0.122 ns on 12 endpoints. The records of the run are kept. The two figures above come from the timer as it was then. A later version still misses both: setup by 0.279 ns on 3 endpoints, and hold by 0.004 ns on 1 endpoint at 1.65 V and by 0.010 ns on 3 endpoints at 1.95 V. These hold figures can be too small, because this timer can make hold look better than it is. Hold is not shown as met. |
+| Static timing with signal integrity, 24.576 MHz, 250 ps clock uncertainty included | at the ss -40 C and ff -40 C corners: setup -0.281 ns on 4 endpoints and hold -0.122 ns on 12 endpoints. The records of the run are kept. The two figures above come from the timer as it was then. A later version still misses both: setup by 0.279 ns on 3 endpoints, and hold by 0.004 ns on 1 endpoint at 1.65 V and by 0.010 ns on 3 endpoints at 1.95 V. These hold misses can be larger, because with crosstalk this timer isn't proven to be on the safe side. Hold is not shown as met. |
 
 Both cold-corner timing results are negative, so operation at 24.576 MHz is not shown at -40 C.
 
